@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Jay Romero</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg" href="assets/blu.svg">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="toast-container"></div>
+    <script src="toast.js"></script>
+        <header>
+        <nav id="left">
+            <a target="_blank" rel="noopener noreferrer" onclick="showToast('❌ 404 Page not found', 'fail')">
+                <div class="btn">
+                <img src="assets/blu.svg" alt="website logo" class="logo">
+                <h1>BLU SYSTEM</h1>
+                </div>
+            </a>
+        </nav>
+    </header>
+    <main>
+        <section id="hero">
+            <div class="inner">
+                <div class="text-area not-found">
+                    <img src="assets/404.svg" alt="404" class="logo" id="not-found">
+                    <h1>Page not found</h1>
+                    <p>Sorry but the page that you're looking for does not exist, have been removed, name changed, or is temporarily unavailable.</p>
+                </div>
+            </div>
+            <div class="btn-area">
+                <a onclick="showToast('❌ Customer support is unavailable at this moment.', 'fail')">
+                    <div class="glass-btn secondary-btn large">
+                        <p>Customer Support</p>
+                        <i class="ri-customer-service-2-fill"></i>
+                    </div>
+                </a>
+                <a  onclick="redirectWithToast('Redirecting back to homepage...', 'default', 'index.html', 2000)">
+                    <div class="glass-btn primary-btn">
+                        <p>Back to Homepage</p>
+                        <i class="ri-arrow-go-back-fill"></i>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+    <img src="assets/blu-fix.svg" alt="blu-bg" class="logo" id="blu-bg">
+</body>
+</html>

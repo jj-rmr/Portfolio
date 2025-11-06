@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Jay Romero</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg" href="assets/blu.svg">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+    <script src="controls.js"></script>
+    <script src="loading.js"></script>
+</head>
+
+<body class="loading">
+    <div id="loading-toast-container"></div>
+    <div id="toast-container"></div>
+    <script src="toast.js"></script>
+    <header>
+        <nav id="left">
+            <a href="not-found.html" rel="noopener noreferrer">
+                <div class="btn">
+                <img src="assets/blu.svg" alt="website logo" class="logo">
+                <h1>BLU SYSTEM</h1>
+                </div>
+            </a>
+        </nav>
+        <nav id="middle">
+
+        </nav>
+        <nav id="right">
+            <a onclick="redirectWithToast('✅ Login success! Redirecting...', 'success', 'https://www.linkedin.com/in/jay-romero-66b361374', 2000, 'newtab')">
+                <div class="glass-btn">
+                    <p>View LinkedIn Profile</p>
+                    <i class="ri-linkedin-fill"></i>
+                </div>
+            </a>
+        </nav>
+    </header>
+    <main>
+        <section id="loading">
+            <div class="inner" id="loading">
+                <img src="assets/blu.svg" alt="blu" id="blu3">
+                <div class="loading">
+                    <svg class="loading-dots" viewBox="0 0 120 30" xmlns="http://www.w3.org/2000/svg" aria-label="Loading">
+                    <circle class="dot" cx="15" cy="15" r="10" fill="#006ef0"/>
+                    <circle class="dot" cx="60" cy="15" r="10" fill="#006ef0"/>
+                    <circle class="dot" cx="105" cy="15" r="10" fill="#006ef0"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+        <section class="content" id="hero">
+            <div class="inner">
+                <img src="assets/formal_id.png" alt="formal pic" id="id">
+                <div class="text-area">
+                    <h3>Hello, I'm Jay</h3>
+                    <h1>UI/UX Designer</h1>
+                    <p>Building brand identities and user-centered digital experiences for businesses establishing their online presence</p>
+                    <a href="#contact">
+                        <div class="glass-btn primary-btn" >
+                            <p>Contact Me</p>
+                            <i class="ri-chat-1-fill"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <a href="#showcase">
+                <div class="glass-btn">
+                    <p>View Showcase</p>
+                    <i class="ri-arrow-down-s-fill"></i>
+                </div>
+            </a>
+        </section>
+        <section class="content" id="showcase">
+            <div class="inner">
+                <div class="nav-controls">
+                    <i class="ri-arrow-left-s-fill chevron left"></i>
+                    <i class="ri-arrow-right-s-fill chevron right active"></i>
+                </div>
+                <div class="text-area">
+                    <img src="assets/blu_wireframe.svg" alt="blu-wireframe" id="blu2">
+                    <h1>Sample Works</h1>
+
+                </div>
+                <div class="sample-area">
+                    <img src="assets/sample.png" alt="sample" class="sample-img">
+                </div>
+            </div>
+            <a href="#services">
+                <div class="glass-btn">
+                    <p>View Services</p>
+                    <i class="ri-arrow-down-s-fill"></i>
+                </div> 
+            </a>       
+        </section>
+        <section class="content" id="services">
+            <div class="inner">
+                <div class="grid-area">
+                    <div>
+                        <h1>Promotional Materials</h1>
+                        <h3>Posters</h3>
+                        <h3>Business Cards</h3>
+                        <h3>Signage</h3>
+                        <h3>Mock-ups</h3>
+                    </div>
+                    <div>
+                        <h1>Prototype</h1>
+                        <h3>Figma Prototype</h3>
+                    </div>
+                    <div>
+                        <h1>Branding</h1>
+                        <h3>Logo</h3>
+                        <h3>Color Palette</h3>
+                        <h3>Typography</h3>
+                    </div>
+                    <div id="contact-area">
+                        <p>Interested in working together?</p>
+                        <a href="#contact">
+                            <div class="glass-btn primary-btn" >
+                                <p>Contact Me</p>
+                                <i class="ri-chat-1-fill"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="content" id="contact">
+            <div class="inner">
+                <img src="assets/formal_id.png" alt="formal pic" id="id">   
+                <div class="text-area">
+                    <h3>Feel free to contact me</h3>
+                    <h1>Jay Romero</h1>
+                    <div class="btn-area-2">
+                        <div id="buttons">
+                            <a onclick="redirectWithToast('✅ Login success! Redirecting...', 'success', 'https://m.me/jayromero05', 2000, 'newtab')">
+                                <div class="glass-btn small" >
+                                    <i class="ri-facebook-fill"></i>
+                                    <p>Jay Romero</p>
+                                </div>
+                            </a>
+                            <a onclick="redirectWithToast('✅ Login success! Redirecting...', 'success', 'https://mail.google.com/mail/?view=cm&fs=1&to=romerojjrmr@gmail.com&su=[Services%20Inquiry]', 2000, 'newtab')">
+                                <div class="glass-btn small" >
+                                    <i class="ri-google-fill"></i>
+                                    <p>romerojjrmr@gmail.com</p>
+                                </div>
+                            </a>
+                            <a onclick="redirectWithToast('✅ Login success! Redirecting...', 'success', 'https://wa.me/639123456789', 2000, 'newtab')">
+                                <div class="glass-btn small" >
+                                    <i class="ri-whatsapp-fill"></i>
+                                    <p>(+63)9123-456-789</p>
+                                </div>
+                            </a>
+                            <a onclick="redirectWithToast('✅ Login success! Redirecting...', 'success', 'https://www.linkedin.com/in/jay-romero-66b361374', 2000, 'newtab')">
+                                <div class="glass-btn small" >
+                                    <i class="ri-linkedin-fill"></i>
+                                    <p>Jay Romero</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div id="text">
+                            <div>
+                                <p>Facebook</p>
+                            </div>
+                            <div>
+                                <p>Google</p>
+                            </div>
+                            <div>
+                                <p>Whatsapp</p>
+                            </div>
+                            <div>
+                                <p>LinkedIn</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <a href="#top">
+                <div class="glass-btn">
+                    <p>Back to Top</p>
+                    <i class="ri-arrow-up-s-fill"></i>
+                </div> 
+            </a> 
+        </section>
+    </main>
+    <img src="assets/blu-bg.svg" alt="blu-bg" class="logo" id="blu-bg">
+    <div class="gradient-bg"></div>
+</body>
+</html>
